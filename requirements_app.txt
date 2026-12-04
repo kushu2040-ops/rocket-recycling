@@ -1,0 +1,16 @@
+# ── Core simulation (original project) ──────────────────────────────────────
+numpy==1.26.4
+opencv-python>=4.11.0
+matplotlib>=3.9.0
+
+# ── Deep learning (CUDA 12.1 build for RTX 3050) ─────────────────────────────
+# Install PyTorch separately with:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# Then install the rest:
+
+# ── GUI ───────────────────────────────────────────────────────────────────────
+PyQt6>=6.7.0
+pyqtgraph>=0.13.7
+
+# ── Packaging (optional, for building .exe) ───────────────────────────────────
+pyinstaller>=6.0
